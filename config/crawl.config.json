@@ -1,0 +1,37 @@
+{
+  "startUrl": "https://fox.tenfore.golf/mounthood/",
+  "allowedHosts": ["fox.tenfore.golf"],
+  "pathPrefix": "/mounthood",
+
+  "maxStates": 150,
+  "maxSubPerSection": 24,
+  "navTimeoutMs": 20000,
+  "actionTimeoutMs": 6000,
+  "idleTimeoutMs": 3500,
+  "settleMs": 500,
+  "dismissModalTexts": ["OK", "Got it", "Accept", "I agree", "Continue", "Close", "Dismiss"],
+
+  "headed": true,
+  "slowMoMs": 0,
+  "throttle": { "minMs": 120, "maxMs": 350 },
+
+  "_comment_guardrails": "Observe-only on PRODUCTION. The crawler discovers routes via goto and inventories interactive elements, but must NEVER click anything that commits a transaction or destroys data. These patterns are matched (case-insensitive) against button/link text AND common attributes; any match is skipped and recorded as a 'guarded' edge.",
+  "neverClickPatterns": [
+    "pay", "checkout", "purchase", "place order", "complete order",
+    "confirm", "book now", "reserve", "submit", "buy",
+    "delete", "remove", "cancel booking", "cancel reservation",
+    "sign out", "log out", "logout", "deactivate", "close account"
+  ],
+
+  "_comment_forms": "Phase-2 form probing is OFF by default for production safety. When enabled, the crawler fills visible inputs with benign test data to surface validation behavior, but submit is still blocked by neverClickPatterns + blockFormSubmit.",
+  "probeForms": false,
+  "blockFormSubmit": true,
+
+  "_comment_apiHost": "API failures here are the richest bug signal; 4xx/5xx responses from this host get flagged hard.",
+  "apiHosts": ["swan.tenfore.golf"],
+
+  "ignoreConsolePatterns": [
+    "Download the Vue Devtools",
+    "third-party cookie"
+  ]
+}

@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Authenticated session — NEVER commit (contains login cookies/tokens)
+auth/
+
+# Crawl output (regenerable; can be large due to screenshots)
+output/raw/
+output/journey-graph.json
+
+# Keep the generated dashboard out of git by default; flip if you want to share it
+output/dashboard/
+
+# OS / editor noise
+.DS_Store
+*.log

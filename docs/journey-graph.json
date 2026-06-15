@@ -1,0 +1,615 @@
+{
+  "generatedAt": null,
+  "stats": {
+    "pages": 14,
+    "edges": 13,
+    "flows": 4,
+    "issues": 11,
+    "high": 4,
+    "medium": 0,
+    "low": 7,
+    "deadEnds": 0,
+    "errorPages": 4
+  },
+  "flows": {
+    "Booking / Tee Times": {
+      "flow": "Booking / Tee Times",
+      "pages": [
+        "p_e513198066db05b3",
+        "p_e58d1458e1c2dc82",
+        "p_857543066f93de03",
+        "p_e60ef4e04403827b"
+      ],
+      "issueCount": 3
+    },
+    "Pro Shop / Store": {
+      "flow": "Pro Shop / Store",
+      "pages": [
+        "p_343c9e8f9c34f4b6",
+        "p_ccf3d6663e60f747",
+        "p_63e08e96f0a9eb85",
+        "p_f35cc3a18128a745"
+      ],
+      "issueCount": 6
+    },
+    "Auth": {
+      "flow": "Auth",
+      "pages": [
+        "p_de76a26e03da73de",
+        "p_a28f34315793d643",
+        "p_a4bb4f531c186e9e",
+        "p_6ddf1c85ee80bfa5",
+        "p_de70cee5a50c16f5"
+      ],
+      "issueCount": 2
+    },
+    "Clinics / Lessons": {
+      "flow": "Clinics / Lessons",
+      "pages": [
+        "p_fdb51aac9af36066"
+      ],
+      "issueCount": 0
+    }
+  },
+  "nodes": {
+    "p_e513198066db05b3": {
+      "id": "p_e513198066db05b3",
+      "flow": "Booking / Tee Times",
+      "status": "ok",
+      "url": "Home",
+      "finalUrl": "https://fox.tenfore.golf/mounthood/",
+      "title": "Mount Hood Golf Course",
+      "h1": "Mount Hood Golf Course",
+      "depth": 0,
+      "screenshot": "screenshots/p_e513198066db05b3.png",
+      "interactiveCounts": {
+        "links": 6,
+        "buttons": 1,
+        "forms": 0,
+        "inputs": 1
+      },
+      "forms": [],
+      "guardedButtons": [],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Tee Times Shop Events Calendar Clinics Mount Hood Golf Course Melrose, MA Saturday, June 13 DATE Jun 13, 2026 PLAYERS 2 8:18 PM 9 1-4 $38.00 Weekend Non Resident 8:27 PM 9 1-4 $38.00 Weekend Non Resident 8:36 PM 9 1-4 $38.00 Weekend Non Resident 8:45 PM 9 1-4 $38.00 Weekend Non Resident 8:54 PM 9 1-4 $38.00 Weekend Non Resident Mount Hood Golf Course 100 Slayton Rd Melrose, MA 02176 (781) 665-6656",
+      "issueCount": 0
+    },
+    "p_e58d1458e1c2dc82": {
+      "id": "p_e58d1458e1c2dc82",
+      "flow": "Booking / Tee Times",
+      "status": "ok",
+      "url": "Home › DATE Jun 13, 2026",
+      "finalUrl": "https://fox.tenfore.golf/mounthood/",
+      "title": "Mount Hood Golf Course",
+      "h1": "Mount Hood Golf Course",
+      "depth": 1,
+      "screenshot": "screenshots/p_e58d1458e1c2dc82.png",
+      "interactiveCounts": {
+        "links": 6,
+        "buttons": 38,
+        "forms": 0,
+        "inputs": 0
+      },
+      "forms": [],
+      "guardedButtons": [],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Tee Times Shop Events Calendar Clinics Mount Hood Golf Course Melrose, MA Saturday, June 13 DATE Jun 13, 2026 PLAYERS 2 June 2026 Su Mo Tu We Th Fr Sa 31 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 1 2 3 4 8:18 PM 9 1-4 $38.00 Weekend Non Resident 8:27 PM 9 1-4 $38.00 Weekend Non Resident 8:36 PM 9 1-4 $38.00 Weekend Non Resident 8:45 PM 9 1-4 $38.00 Weekend Non Resident 8:54 PM 9 1-4 $38.00 Weekend Non Resident Mount Hood Golf Course 100 Slayton Rd Melrose, ",
+      "issueCount": 0
+    },
+    "p_857543066f93de03": {
+      "id": "p_857543066f93de03",
+      "flow": "Booking / Tee Times",
+      "status": "ok",
+      "url": "Home › PLAYERS 2",
+      "finalUrl": "https://fox.tenfore.golf/mounthood/",
+      "title": "Mount Hood Golf Course",
+      "h1": "Mount Hood Golf Course",
+      "depth": 1,
+      "screenshot": "screenshots/p_857543066f93de03.png",
+      "interactiveCounts": {
+        "links": 6,
+        "buttons": 7,
+        "forms": 0,
+        "inputs": 0
+      },
+      "forms": [],
+      "guardedButtons": [],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Tee Times Shop Events Calendar Clinics Mount Hood Golf Course Melrose, MA Saturday, June 13 DATE Jun 13, 2026 PLAYERS 2 2 1 2 3 4 8:18 PM 9 1-4 $38.00 Weekend Non Resident 8:27 PM 9 1-4 $38.00 Weekend Non Resident 8:36 PM 9 1-4 $38.00 Weekend Non Resident 8:45 PM 9 1-4 $38.00 Weekend Non Resident 8:54 PM 9 1-4 $38.00 Weekend Non Resident Mount Hood Golf Course 100 Slayton Rd Melrose, MA 02176 (781) 665-6656",
+      "issueCount": 0
+    },
+    "p_e60ef4e04403827b": {
+      "id": "p_e60ef4e04403827b",
+      "flow": "Booking / Tee Times",
+      "status": "error",
+      "url": "Home › 8:18 PM 9 1-4 $38.00 Weekend Non Resident",
+      "finalUrl": "https://fox.tenfore.golf/tee-time/7703991?players=2&holes=18",
+      "title": "Mount Hood Golf Course",
+      "h1": "Mount Hood Golf Course",
+      "depth": 1,
+      "screenshot": "screenshots/p_e60ef4e04403827b.png",
+      "interactiveCounts": {
+        "links": 6,
+        "buttons": 5,
+        "forms": 0,
+        "inputs": 0
+      },
+      "forms": [],
+      "guardedButtons": [
+        "Reserve"
+      ],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Tee Times Shop Events Calendar Clinics Mount Hood Golf Course Melrose, MA Back to Tee Times PLAYERS 2 HOLES 9 TRANSPORTATION Walk 1 Sign in to continue Sign in or create an account to book this tee time. Sign In 2 Player 2 Tap to add player details Edit Info Booking Summary Saturday, June 13 08:18 PM Mount Hood 2 Players • 9 Holes GREEN FEES Player 1 (Weekend Non Resident) $38.00 Player 2 (Weekend Non Resident) $38.00 TRANSPORTATION Walking $0.00 × 2 Final pricing including taxes and fees will b",
+      "issueCount": 3
+    },
+    "p_343c9e8f9c34f4b6": {
+      "id": "p_343c9e8f9c34f4b6",
+      "flow": "Pro Shop / Store",
+      "status": "error",
+      "url": "Home › Shop",
+      "finalUrl": "https://fox.tenfore.golf/mounthood/shop",
+      "title": "Mount Hood Golf Course",
+      "h1": "Mount Hood Golf Course",
+      "depth": 1,
+      "screenshot": "screenshots/p_343c9e8f9c34f4b6.png",
+      "interactiveCounts": {
+        "links": 8,
+        "buttons": 4,
+        "forms": 0,
+        "inputs": 0
+      },
+      "forms": [],
+      "guardedButtons": [],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Tee Times Shop Events Calendar Clinics Mount Hood Golf Course Melrose, MA Shop Shop Simulator Gift Cards Featured Products SIM 10 PAK Card $255.00 Mount Hood Golf Course 100 Slayton Rd Melrose, MA 02176 (781) 665-6656",
+      "issueCount": 2
+    },
+    "p_ccf3d6663e60f747": {
+      "id": "p_ccf3d6663e60f747",
+      "flow": "Pro Shop / Store",
+      "status": "ok",
+      "url": "Home › Shop › Simulator",
+      "finalUrl": "https://fox.tenfore.golf/mounthood/shop",
+      "title": "Mount Hood Golf Course",
+      "h1": "Mount Hood Golf Course",
+      "depth": 2,
+      "screenshot": "screenshots/p_ccf3d6663e60f747.png",
+      "interactiveCounts": {
+        "links": 8,
+        "buttons": 5,
+        "forms": 0,
+        "inputs": 0
+      },
+      "forms": [],
+      "guardedButtons": [],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Tee Times Shop Events Calendar Clinics Mount Hood Golf Course Melrose, MA Shop Shop Simulator All Simulator Gift Cards Featured Products SIM 10 PAK Card $255.00 Mount Hood Golf Course 100 Slayton Rd Melrose, MA 02176 (781) 665-6656",
+      "issueCount": 0
+    },
+    "p_63e08e96f0a9eb85": {
+      "id": "p_63e08e96f0a9eb85",
+      "flow": "Pro Shop / Store",
+      "status": "error",
+      "url": "Home › Shop › Gift Cards",
+      "finalUrl": "https://fox.tenfore.golf/mounthood/shop/gift-cards",
+      "title": "Mount Hood Golf Course",
+      "h1": "Mount Hood Golf Course",
+      "depth": 2,
+      "screenshot": "screenshots/p_63e08e96f0a9eb85.png",
+      "interactiveCounts": {
+        "links": 7,
+        "buttons": 6,
+        "forms": 0,
+        "inputs": 3
+      },
+      "forms": [],
+      "guardedButtons": [
+        "Purchase for Myself",
+        "Purchase as Gift"
+      ],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Tee Times Shop Events Calendar Clinics Mount Hood Golf Course Melrose, MA Shop Shop Gift Cards Simulator Gift Cards Gift Card Amount (USD) $ Personal Message (optional) Add a personal touch! Your message will be included in the gift card email. Purchase for Myself Purchase as Gift Mount Hood Golf Course 100 Slayton Rd Melrose, MA 02176 (781) 665-6656",
+      "issueCount": 2
+    },
+    "p_f35cc3a18128a745": {
+      "id": "p_f35cc3a18128a745",
+      "flow": "Pro Shop / Store",
+      "status": "error",
+      "url": "Home › Shop › SIM 10 PAK Card $255.00",
+      "finalUrl": "https://fox.tenfore.golf/mounthood/shop/product/42819",
+      "title": "Mount Hood Golf Course",
+      "h1": "Mount Hood Golf Course",
+      "depth": 2,
+      "screenshot": "screenshots/p_f35cc3a18128a745.png",
+      "interactiveCounts": {
+        "links": 9,
+        "buttons": 5,
+        "forms": 0,
+        "inputs": 1
+      },
+      "forms": [],
+      "guardedButtons": [],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Tee Times Shop Events Calendar Clinics Mount Hood Golf Course Melrose, MA Shop Shop Simulator Other SIM 10 PAK Card Simulator Gift Cards SIM 10 PAK Card $255.00 145 in stock Quantity 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 Add to Cart Mount Hood Golf Course 100 Slayton Rd Melrose, MA 02176 (781) 665-6656",
+      "issueCount": 2
+    },
+    "p_de76a26e03da73de": {
+      "id": "p_de76a26e03da73de",
+      "flow": "Auth",
+      "status": "ok",
+      "url": "Home › Events",
+      "finalUrl": "https://fox.tenfore.golf/auth/login?returnTo=/events/",
+      "title": "Sign in to Mount Hood Golf Course",
+      "h1": "Sign in to Mount Hood Golf Course",
+      "depth": 1,
+      "screenshot": "screenshots/p_de76a26e03da73de.png",
+      "interactiveCounts": {
+        "links": 0,
+        "buttons": 7,
+        "forms": 1,
+        "inputs": 3
+      },
+      "forms": [
+        {
+          "inputs": [
+            {
+              "name": null,
+              "type": "email",
+              "required": false
+            },
+            {
+              "name": null,
+              "type": "password",
+              "required": false
+            },
+            {
+              "name": null,
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "guardedButtons": [],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Welcome back Sign in to Mount Hood Golf Course Signing in is required to reserve your tee time. Remember me Forgot password? Sign in or sign in with Don't have an account? Sign up Welcome! Thank you for choosing to golf with Mount Hood Golf Course",
+      "issueCount": 1
+    },
+    "p_a28f34315793d643": {
+      "id": "p_a28f34315793d643",
+      "flow": "Auth",
+      "status": "ok",
+      "url": "Home › Events › Forgot password?",
+      "finalUrl": "https://fox.tenfore.golf/auth/password",
+      "title": "MOUNT HOOD GOLF COURSE",
+      "h1": "MOUNT HOOD GOLF COURSE",
+      "depth": 2,
+      "screenshot": "screenshots/p_a28f34315793d643.png",
+      "interactiveCounts": {
+        "links": 0,
+        "buttons": 1,
+        "forms": 0,
+        "inputs": 3
+      },
+      "forms": [],
+      "guardedButtons": [],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "WELCOME TO MOUNT HOOD GOLF COURSE Password Reset Continue",
+      "issueCount": 0
+    },
+    "p_a4bb4f531c186e9e": {
+      "id": "p_a4bb4f531c186e9e",
+      "flow": "Auth",
+      "status": "ok",
+      "url": "Home › Events › Sign in with ID.me",
+      "finalUrl": "https://fox.tenfore.golf/courses",
+      "title": "Sign in with ID.me",
+      "h1": "",
+      "depth": 2,
+      "screenshot": "screenshots/p_a4bb4f531c186e9e.png",
+      "interactiveCounts": {
+        "links": 0,
+        "buttons": 0,
+        "forms": 0,
+        "inputs": 0
+      },
+      "forms": [],
+      "guardedButtons": [],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Select Your Course Schule Oaks The Dunes of Delgado PROD Kings Gate Golf Club The Nest Par 3 Flint Ridge Golf Club Ross Rogers-Wild Horse Comanche Trail-Tomahawk Ross Rogers-Mustang Cuero Park Municipal Golf Course San Felipe Springs Golf Course Windcrest Golf Club Farmington Country Club TenFore Golf Bushwood Country Club Comanche Trail-Arrowhead Sandhill Crane Golf Club Diamante Country Club Astor Creek Golf & Country Club Tullymore Golf Course St Ives Golf Course Wild Marsh Golf Club Falls Ro",
+      "issueCount": 1
+    },
+    "p_6ddf1c85ee80bfa5": {
+      "id": "p_6ddf1c85ee80bfa5",
+      "flow": "Auth",
+      "status": "ok",
+      "url": "Home › Events › Sign up",
+      "finalUrl": "https://fox.tenfore.golf/auth/signup?returnTo=/events/",
+      "title": "Create Account for Mount Hood Golf Course",
+      "h1": "Create Account for Mount Hood Golf Course",
+      "depth": 2,
+      "screenshot": "screenshots/p_6ddf1c85ee80bfa5.png",
+      "interactiveCounts": {
+        "links": 0,
+        "buttons": 2,
+        "forms": 1,
+        "inputs": 12
+      },
+      "forms": [
+        {
+          "inputs": [
+            {
+              "name": null,
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": null,
+              "type": "text",
+              "required": true
+            },
+            {
+              "name": null,
+              "type": "email",
+              "required": true
+            },
+            {
+              "name": null,
+              "type": "email",
+              "required": true
+            },
+            {
+              "name": null,
+              "type": "text",
+              "required": false
+            },
+            {
+              "name": null,
+              "type": "select",
+              "required": false
+            },
+            {
+              "name": null,
+              "type": "select",
+              "required": false
+            },
+            {
+              "name": null,
+              "type": "select",
+              "required": false
+            },
+            {
+              "name": null,
+              "type": "password",
+              "required": true
+            },
+            {
+              "name": null,
+              "type": "password",
+              "required": false
+            },
+            {
+              "name": "g-recaptcha-response",
+              "type": "textarea",
+              "required": false
+            }
+          ]
+        }
+      ],
+      "guardedButtons": [],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Start your journey Create Account for Mount Hood Golf Course Create your account to get started Birthdate Month Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec Day Year 1926 1927 1928 1929 1930 1931 1932 1933 1934 1935 1936 1937 1938 1939 1940 1941 1942 1943 1944 1945 1946 1947 1948 1949 1950 1951 1952 1953 1954 1955 1956 1957 1958 1959 1960 1961 1962 1963 1964 1965 1966 1967 1968 1969 1970 1971 1972 1973 1974 1975 1976 1977 1978 1979 1980 1981 1982 1983 1984 1985 1986 1987 1988 1989 1990 1991 1",
+      "issueCount": 0
+    },
+    "p_de70cee5a50c16f5": {
+      "id": "p_de70cee5a50c16f5",
+      "flow": "Auth",
+      "status": "ok",
+      "url": "Home › Calendar › Sign in with ID.me",
+      "finalUrl": "https://api.id.me/oauth/authorize?client_id=ea7c3daea5802c77ab2c1c28e9b1c1e5&redirect_uri=https%3A%2F%2Ffox.tenfore.golf%2Fverification&response_type=code+id_token&scope=openid%20email&state=MTc4MTM5NjAxNToyZGM1MzNiODc0MTI0NDU0M2QyNmMyODI5NGQ1YzYyMTowOjYyODI5Y2EwMWVkNTU4YjdkYjUyODFlODZmMGExMTEwZjU5Zjc0YzFjNzU5NGY0NDYwZWZmMWNjMjFlMjkwNzM&nonce=MTc4MTM5NjAxNTowOThiYzliZDlmMWIxYWIyOTU1MWU1MDBhNDMyNDNiODowOmU0M2EwNGZlZWFiMzBkNDQ4MTY5NjI1ZjBjMzkzODk5NjdjMDRhM2VlN2VmZTIyYWQyMDRiZjk3ZDJlODY4ZWI",
+      "title": "Sign in with ID.me",
+      "h1": "",
+      "depth": 2,
+      "screenshot": "screenshots/p_de70cee5a50c16f5.png",
+      "interactiveCounts": {
+        "links": 0,
+        "buttons": 0,
+        "forms": 1,
+        "inputs": 0
+      },
+      "forms": [
+        {
+          "inputs": []
+        }
+      ],
+      "guardedButtons": [],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Please wait while you are being redirected...",
+      "issueCount": 0
+    },
+    "p_fdb51aac9af36066": {
+      "id": "p_fdb51aac9af36066",
+      "flow": "Clinics / Lessons",
+      "status": "ok",
+      "url": "Home › Clinics",
+      "finalUrl": "https://fox.tenfore.golf/mounthood/clinics/",
+      "title": "Mount Hood Golf Course",
+      "h1": "Mount Hood Golf Course",
+      "depth": 1,
+      "screenshot": "screenshots/p_fdb51aac9af36066.png",
+      "interactiveCounts": {
+        "links": 6,
+        "buttons": 1,
+        "forms": 0,
+        "inputs": 0
+      },
+      "forms": [],
+      "guardedButtons": [],
+      "guardedLinks": [],
+      "externalCount": 0,
+      "bodySample": "Tee Times Shop Events Calendar Clinics Mount Hood Golf Course Melrose, MA Clinics No clinics available at the moment. Check back later for upcoming clinics. Mount Hood Golf Course 100 Slayton Rd Melrose, MA 02176 (781) 665-6656",
+      "issueCount": 0
+    }
+  },
+  "edges": [
+    {
+      "from": "p_e513198066db05b3",
+      "to": "p_e58d1458e1c2dc82",
+      "label": "DATE Jun 13, 2026",
+      "broken": false
+    },
+    {
+      "from": "p_e513198066db05b3",
+      "to": "p_857543066f93de03",
+      "label": "PLAYERS 2",
+      "broken": false
+    },
+    {
+      "from": "p_e513198066db05b3",
+      "to": "p_e60ef4e04403827b",
+      "label": "8:18 PM 9 1-4 $38.00 Weekend Non Resident",
+      "broken": false
+    },
+    {
+      "from": "p_e513198066db05b3",
+      "to": "p_343c9e8f9c34f4b6",
+      "label": "Shop",
+      "broken": false
+    },
+    {
+      "from": "p_e513198066db05b3",
+      "to": "p_de76a26e03da73de",
+      "label": "Events",
+      "broken": false
+    },
+    {
+      "from": "p_e513198066db05b3",
+      "to": "p_fdb51aac9af36066",
+      "label": "Clinics",
+      "broken": false
+    },
+    {
+      "from": "p_343c9e8f9c34f4b6",
+      "to": "p_ccf3d6663e60f747",
+      "label": "Simulator",
+      "broken": false
+    },
+    {
+      "from": "p_343c9e8f9c34f4b6",
+      "to": "p_63e08e96f0a9eb85",
+      "label": "Gift Cards",
+      "broken": false
+    },
+    {
+      "from": "p_343c9e8f9c34f4b6",
+      "to": "p_f35cc3a18128a745",
+      "label": "SIM 10 PAK Card $255.00",
+      "broken": false
+    },
+    {
+      "from": "p_de76a26e03da73de",
+      "to": "p_a28f34315793d643",
+      "label": "Forgot password?",
+      "broken": false
+    },
+    {
+      "from": "p_de76a26e03da73de",
+      "to": "p_a4bb4f531c186e9e",
+      "label": "Sign in with ID.me",
+      "broken": false
+    },
+    {
+      "from": "p_de76a26e03da73de",
+      "to": "p_6ddf1c85ee80bfa5",
+      "label": "Sign up",
+      "broken": false
+    },
+    {
+      "from": "p_de76a26e03da73de",
+      "to": "p_de70cee5a50c16f5",
+      "label": "Sign in with ID.me",
+      "broken": false
+    }
+  ],
+  "issues": [
+    {
+      "severity": "high",
+      "kind": "broken-asset",
+      "nodeId": "p_e60ef4e04403827b",
+      "detail": "Asset failed to load: https://fox.tenfore.golf/assets/payment.css (failed)"
+    },
+    {
+      "severity": "high",
+      "kind": "broken-asset",
+      "nodeId": "p_343c9e8f9c34f4b6",
+      "detail": "Asset failed to load: https://fox.tenfore.golf/assets/payment.css (failed)"
+    },
+    {
+      "severity": "high",
+      "kind": "broken-asset",
+      "nodeId": "p_63e08e96f0a9eb85",
+      "detail": "Asset failed to load: https://fox.tenfore.golf/assets/payment.css (failed)"
+    },
+    {
+      "severity": "high",
+      "kind": "broken-asset",
+      "nodeId": "p_f35cc3a18128a745",
+      "detail": "Asset failed to load: https://fox.tenfore.golf/assets/payment.css (failed)"
+    },
+    {
+      "severity": "low",
+      "kind": "console-error",
+      "nodeId": "p_e60ef4e04403827b",
+      "detail": "2 console message(s)"
+    },
+    {
+      "severity": "low",
+      "kind": "auth-wall",
+      "nodeId": "p_e60ef4e04403827b",
+      "detail": "Action gated behind sign-in (login required to proceed)"
+    },
+    {
+      "severity": "low",
+      "kind": "console-error",
+      "nodeId": "p_343c9e8f9c34f4b6",
+      "detail": "2 console message(s)"
+    },
+    {
+      "severity": "low",
+      "kind": "console-error",
+      "nodeId": "p_63e08e96f0a9eb85",
+      "detail": "2 console message(s)"
+    },
+    {
+      "severity": "low",
+      "kind": "console-error",
+      "nodeId": "p_f35cc3a18128a745",
+      "detail": "2 console message(s)"
+    },
+    {
+      "severity": "low",
+      "kind": "auth-wall",
+      "nodeId": "p_de76a26e03da73de",
+      "detail": "Action gated behind sign-in (login required to proceed)"
+    },
+    {
+      "severity": "low",
+      "kind": "network-error",
+      "nodeId": "p_a4bb4f531c186e9e",
+      "detail": "Failed request: https://accounts.google.com/gsi/button?type=icon&theme=outline&size=large&text=undefined&shape=undefined&logo_alignment=undefined&width=undefined&locale=undefined&is_fedcm_supported=true&client_id=97318296260-97a39dm5kq0eijui0dk3ilu3s593u7t2.apps.googleusercontent.com&iframe_id=g"
+    }
+  ]
+}

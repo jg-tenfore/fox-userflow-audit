@@ -1,0 +1,22 @@
+{
+  "name": "tenfore-user-journey-audit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Playwright-driven user-journey crawl + audit of fox.tenfore.golf/mounthood, visualized as an interactive HTML map.",
+  "scripts": {
+    "login": "node scripts/01-login.mjs",
+    "crawl": "node scripts/02-crawl.mjs",
+    "analyze": "node scripts/03-analyze.mjs",
+    "dashboard": "node scripts/04-build-dashboard.mjs",
+    "audit": "npm run crawl && npm run analyze && npm run dashboard",
+    "open": "open output/dashboard/index.html",
+    "serve": "python3 -m http.server 8080 --directory output",
+    "artifact": "INLINE=1 node scripts/04-build-dashboard.mjs",
+    "site": "SITE=1 node scripts/04-build-dashboard.mjs",
+    "browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}
